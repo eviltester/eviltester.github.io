@@ -1,6 +1,6 @@
-# Evil Tester project directory
+# [Alan Richardson](http://linkedin.com/in/eviltester) - [EvilTester.com](https://eviltester.com)
 
-[Browse all projects](https://eviltester.github.io/) by [Alan Richardson](https://github.com/eviltester) · [EvilTester.com](https://eviltester.com/)
+[Project directory](https://eviltester.github.io/) · [GitHub profile](https://github.com/eviltester)
 
 ## Games
 
