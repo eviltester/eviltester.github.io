@@ -11,7 +11,7 @@
 
 - [Tunnel Maze Zoom](https://eviltester.github.io/tunnel-maze-zoom/) a Neon Action Frenzy Arcade Style Game
 - [Decorate Christmas Tree Game](https://eviltester.github.io/christmas-tree-game/)
-- [3D Vector Space Shooter Game](https://eviltester.github.io/3dspacegame/) [src](https://github.com/eviltester/3dspacegame)
+- [3D Vector Space Shooter Game](https://eviltester.github.io/3dspacegame/) - [src](https://github.com/eviltester/3dspacegame)
 
 ## Education
 
