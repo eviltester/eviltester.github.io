@@ -6,6 +6,8 @@
 - [eviltester.github.io/synchole/index.html](https://eviltester.github.io/synchole/index.html)
 - [eviltester.github.io/TestingApp](https://eviltester.github.io/TestingApp)
 - [eviltester.github.io/7charval](https://eviltester.github.io/7charval)
+- [GEM Guitar Tools](https://eviltester.github.io/gem-guitar-tools/) - [src](https://github.com/eviltester/gem-guitar-tools)
+- [Notion Relationship Explorer](https://eviltester.github.io/notion-ui/)
 
 ## Games
 
@@ -17,6 +19,8 @@
 ## Education
 
 - [Conference Talks Archive - Evil Tester Talks](https://eviltester.github.io/eviltester-talks/)
+- [JUnit Examples](https://eviltester.github.io/junitexamples/) - [src](https://github.com/eviltester/junitexamples)
+- [Black Ops Testing](https://eviltester.github.io/blackopstestingwebsite/) - [src](https://github.com/eviltester/blackopstestingwebsite)
 
 AND...
 
