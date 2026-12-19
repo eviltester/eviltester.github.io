@@ -9,9 +9,10 @@
 
 ## Games
 
-- [Tunnel Maze Zoom](https://eviltester.github.io/tunnel-maze-zoom/) a Neon Action Frenzy Arcade Style Game
-- [Decorate Christmas Tree Game](https://eviltester.github.io/christmas-tree-game/)
+- [Tunnel Maze Zoom](https://eviltester.github.io/tunnel-maze-zoom/) a Neon Action Frenzy Arcade Style Game - [src](https://github.com/eviltester/tunnel-maze-zoom)
+- [Decorate Christmas Tree Game](https://eviltester.github.io/christmas-tree-game/) - [src](https://github.com/eviltester/christmas-tree-game)
 - [3D Vector Space Shooter Game](https://eviltester.github.io/3dspacegame/) - [src](https://github.com/eviltester/3dspacegame)
+- [Zone of Battle 2D (Vector Tank Game)](https://eviltester.github.io/2dvectortankgame/) - [src](https://github.com/eviltester/2dvectortankgame)
 
 ## Education
 
