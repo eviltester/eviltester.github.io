@@ -7,6 +7,16 @@
 - [eviltester.github.io/TestingApp](https://eviltester.github.io/TestingApp)
 - [eviltester.github.io/7charval](https://eviltester.github.io/7charval)
 
+## Games
+
+- [Tunnel Maze Zoom](https://eviltester.github.io/tunnel-maze-zoom/) a Neon Action Frenzy Arcade Style Game
+- [Decorate Christmas Tree Game](https://eviltester.github.io/christmas-tree-game/)
+- [3D Vector Space Shooter Game](https://eviltester.github.io/3dspacegame/)
+
+## Education
+
+- [Conference Talks Archive - Evil Tester Talks](https://eviltester.github.io/eviltester-talks/)
+
 AND...
 
 - Github Profile [github.com/eviltester](https://github.com/eviltester)
